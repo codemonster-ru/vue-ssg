@@ -36,6 +36,9 @@ jobs:
       - name: Verify Docs Template Is Synced
         run: git diff --exit-code
 
+      - name: Core Tests
+        run: npm test --workspace @codemonster-ru/vue-ssg-core
+
       - name: App Check
         run: npm run check
 
