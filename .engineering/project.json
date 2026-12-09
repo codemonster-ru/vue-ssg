@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "projectName": "Vue SSG",
+  "profile": "ui",
+  "documents": ["CONTRIBUTING.md", "SECURITY.md", "RELEASE.md", "docs/engineering.md"]
+}
