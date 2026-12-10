@@ -44,9 +44,12 @@ npm run release:check
 
 This runs:
 
+- `sync:docs-template` to update the scaffold's `docs` template from `apps/demo`
 - package typechecks
 - core build
 - `npm pack --dry-run` for both packages
+
+[CI](.github/workflows/ci.yml) also runs the template sync separately and uses `git diff --exit-code` to verify that the committed template is already current.
 
 ## 3. Configure Trusted Publisher (one-time)
 
