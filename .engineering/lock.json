@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.5.1",
-  "commit": "0e8f987bfd494711c8b3c81c5204205f715481e1",
-  "sourceDigest": "b85eb9fa0001ae252735b7706e0e8f09279ea3a966a3b24f661e7765684a237c",
+  "version": "1.5.2",
+  "commit": "0f84c880198056feadbf7745448b01aa8077066f",
+  "sourceDigest": "e72d0f5c77e7d4f3c0d5062ba634faef797959b264b4f2f87bbc8ff64fb6a52c",
   "profile": "ui",
   "files": {
     ".agents/skills/codemonster-engineering/SKILL.md": "80215254ff0018dadc4a1d6ae1d4dbb4ddf794e58e978559cb4358eb04c053a2",
@@ -19,7 +19,7 @@
     ".codex/agents/ui_ux_designer.toml": "282f416de83af79576f7b4234d263b6e42c85e4e5f7d7b2067ac284364f69f40",
     ".codex/agents/visual_qa_engineer.toml": "7b31423f6814750be16ab52fcba9a531972d9775021068a07519d57bab44a73d",
     ".codex/config.toml": "38d6e8fc1d3a90630a0bf7da4ce001f308a8373d96167745335b4bc94537aa5f",
-    ".engineering/workflow.md": "35a8beadaebf3e0d0152c1beb9093768385fa27267503ed98d4fa4324484be08",
+    ".engineering/workflow.md": "b7ea69d82d85f60a57f4491c57fb636c19a0634f27da357f41c8867858296227",
     "AGENTS.md": "17764478b00e8e7184877652aafa3b2dcae21bcbcd166e3d8d0fdfc1ef22c8cb"
   }
 }
